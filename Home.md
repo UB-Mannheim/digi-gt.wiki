@@ -45,4 +45,4 @@ chmod +r ../kraken/*.xml
 perl -i -ne "tr|\r||d; next if /^\s*$/;print" *.xml
 ```
 
-Das Ergebnis ist dann mit den neu installierten Volltexten abrufbar, für das Beispiel unter http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22717.
+Das Ergebnis ist dann mit den neu installierten Volltexten abrufbar, siehe [Beispiel](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22717).
