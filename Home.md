@@ -44,3 +44,5 @@ for i in $(ls ../kraken | sort -n | sed s/_.*//); do ln -svf ../kraken/${i}_*xml
 chmod +r ../kraken/*.xml
 perl -i -ne "tr|\r||d; next if /^\s*$/;print" *.xml
 ```
+
+Das Ergebnis ist dann mit den neu installierten Volltexten abrufbar, für das Beispiel unter http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22717.
