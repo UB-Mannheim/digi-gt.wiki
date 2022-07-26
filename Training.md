@@ -1,5 +1,7 @@
 ## Training
 
+Trained models are available from https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/kraken/digi-gt/.
+
 ### Vorbereitung für das Training
 
 Die für das Training benötigten Bilddateien können so abgerufen werden:
@@ -130,7 +132,13 @@ stage 42/∞ ━━━━━━━━━━━━━━━━━━━━━━�
 stage 43/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2923/2923 0:00:00 0:09:07 val_accuracy: 0.99115  early_stopping: 16/20 0.99164
 stage 44/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2923/2923 0:00:00 0:09:05 val_accuracy: 0.99101  early_stopping: 17/20 0.99164
 stage 45/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2923/2923 0:00:00 0:09:12 val_accuracy: 0.99039  early_stopping: 18/20 0.99164
-stage 46/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 25/2923 0:10:31 0:00:05 val_accuracy: 0.99039  early_stopping: 18/20 0.99164
+stage 46/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2923/2923 0:00:00 0:09:08 val_accuracy: 0.99081  early_stopping: 19/20 0.99164
+stage 47/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2923/2923 0:00:00 0:09:04 val_accuracy: 0.99053  early_stopping: 20/20 0.99164
+Moving best model luther_27.mlmodel (0.9916366934776306) to luther_best.mlmodel
+
+real    434m24.629s
+user    2223m15.756s
+sys     6780m50.936s
 ```
 
 Stage 22 and later stages took more time because another Kraken training for `reichsanzeiger-gt` was started and running parallel.
