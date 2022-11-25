@@ -11,7 +11,7 @@ for ppn in PPN*; do (cd $ppn; wget $(git grep externalRef .|sed s/.*externalRef=
 
 ### Training mit Kraken
 
-Für das Nachtraining wird `austriannewspapers.mlmodel` als Ausgangsbasis verwendet:
+Für das Nachtraining wird [`austriannewspapers.mlmodel`](https://github.com/UB-Mannheim/AustrianNewspapers/wiki/Training-with-Kraken) als Ausgangsbasis verwendet:
 
 ```
 (venv3.9) $ time nice ketos train -f page -i ~/.config/kraken/austriannewspapers.mlmodel -o luther -d cuda:0 --lag 20 -r 0.0001 -B 1 -w 0 -s '[1,120,0,1 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 S1(1x0)1,3 Lbx200 Do0.1,2 Lbx200 Do.1,2 Lbx200 Do]' --resize add */*.xml
