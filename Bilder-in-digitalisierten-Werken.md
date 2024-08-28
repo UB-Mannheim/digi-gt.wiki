@@ -13,12 +13,15 @@ Deshalb ist hier bei einer erkannten Abbildung interessant, ob diese im Text als
 
 Beispiele für _Meyers Historischer Kalender_:
 
-- 1914:
+* 1914:
    * Mit Urheberangabe:
       * _Nach Photographie von [D. Steilen, Vegesack](https://de.wikipedia.org/wiki/Diedrich_Steilen)_ (+ 1961)
-      * _ Nach Photographie von G. Zimmermann, Kreuznach_
-   * Ohne Urheberangabe: _Nach Photographie._
-   * Mit Quellenangabe: _Aus Hans Meyer und Walter Gerbing, Geographischer Bilderatlas aller Länder der Erde_ (1913)
-   * Mit Quellenangabe: _Aus „Helmolts Weltgeschichte", 2. aufläge, Band 2._
+      * _Nach Photographie von G. Zimmermann, Kreuznach_ (nicht auffindbar)
+      * _Nach Photographie von R.Liep, Leipzig_ (nicht auffindbar)
+   * Ohne Urheberangabe:
+      * _Nach Photographie._
+   * Mit Quellenangabe:
+      * _Aus Hans Meyer und Walter Gerbing, Geographischer Bilderatlas aller Länder der Erde_ (1913)
+      * _Aus „Helmolts Weltgeschichte", 2. Auflage, Band 2._
 
 
