@@ -24,4 +24,10 @@ Beispiele für _Meyers Historischer Kalender_:
       * _Aus Hans Meyer und Walter Gerbing, Geographischer Bilderatlas aller Länder der Erde_ (1913)
       * _Aus „Helmolts Weltgeschichte", 2. Auflage, Band 2._
 
+* 1942:
+   * Mit Urheberangabe:
+      * _Aquarell von Paul Rosentreter_ (+ 1943)
+      * _Lichtbild Dr. Aurel Schwabik_ (Innsbruck, keine weiteren Daten bekannt)
+      * _Lichtbild: Hans Kenner, Darmstadt_ (Lebensdaten unbekannt)
+      * _Lichtbild: [Prof. Dr. Erwin Scheu, Königsberg](https://de.wikipedia.org/wiki/Erwin_Scheu)_ (+ 1981)
 
