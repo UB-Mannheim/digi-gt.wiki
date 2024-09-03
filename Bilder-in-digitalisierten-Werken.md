@@ -6,10 +6,13 @@ Mögliche Verwendung:
 *  Bilddatenbank
    * Klassifizierung der Bilder durch KI
 
-## Lichtbilder
+## Lichtbilder und Lichtbildwerke
 
-Lichtbilder als Spezialfall von Abbildungen unterliegen eventuell noch einem urheberrechtlichen Schutz.
-Deshalb ist hier bei einer erkannten Abbildung interessant, ob diese im Text als Lichtbild gekennzeichnet ist und ob in diesem Fall auch ein Fotograf angegeben ist.
+Für Lichtbilder ist die Schutzfrist nur 50 Jahre ab der ersten Veröffentlichung.
+
+Lichtbildwerke unterliegen eventuell noch einem urheberrechtlichen Schutz, da für diese eine Schutzfrist von 70 Jahren ab Tod des Urhebers gilt.
+
+Deshalb ist bei einer erkannten Abbildung interessant, ob diese im Text als Lichtbild gekennzeichnet ist und ob in diesem Fall auch ein Fotograf angegeben ist. Zusätzlich muss entschieden werden, ob das Lichtbild als Lichtbildwerk einzustufen ist.
 
 Beispiele für _Meyers Historischer Kalender_:
 
