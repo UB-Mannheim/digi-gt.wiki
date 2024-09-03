@@ -27,6 +27,19 @@ Beispiele für _Meyers Historischer Kalender_:
       * _Aus Hans Meyer und Walter Gerbing, Geographischer Bilderatlas aller Länder der Erde_ (1913)
       * _Aus „Helmolts Weltgeschichte", 2. Auflage, Band 2._
 
+* 1941:
+   * Mit Urheberangabe:
+      * _Aufnahme Lore Bücking, Leipzig
+      * _Aufnahme Hams Bittner, Berlin
+      * _Gemälde von Arnold Boedlin in der Berliner Nationalgalerie
+      * _Gemälde von Souchon im Besitz der Tunnelgesellschaft zu Leipzig
+   * Ohne Urheberangabe:
+      * Aigues-Mortes im Rhonedelta in Südfrankreich. (gar keine Quellenangabe)
+   * Mit Quellenangabe:
+      * _Aus „Die Große Weltgeschichte. Bd. 8: „Spanien und Portugal“ von Dr. Richard Konekte
+      * _Erläuterungen zum Sternenhimmel siehe S. 366ff. Dr. Weber
+      * _Aus einer Folge von 12 Monatsblättern des Malers Caspar Luyken in einem Folioband (Solg. 1904) der Stadtbibliothek zu Nürnberg
+
 * 1942:
    * Mit Urheberangabe:
       * _Aquarell von Paul Rosentreter_ (+ 1943)
