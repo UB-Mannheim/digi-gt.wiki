@@ -27,10 +27,16 @@ Beispiele für _Meyers Historischer Kalender_:
       * _Aus Hans Meyer und Walter Gerbing, Geographischer Bilderatlas aller Länder der Erde_ (1913)
       * _Aus „Helmolts Weltgeschichte", 2. Auflage, Band 2._
 
+* 1935:
+   * Mit Urheberangabe:
+      * _Phot. F.v.Luschan_ (+ 1924)
+      * _Phot. Rudolf Herold, Magdeburg._ 
+      * _Phot. Verkehrsamt der Stadt Magdeburg._
+      * _Nach einem Kupferstich von M. Merian, 1645._
+
 * 1941:
    * Mit Urheberangabe:
       * _Aufnahme Lore Bücking, Leipzig_
-      * _Aufnahme Hans Bittner, Berlin_
       * _Gemälde von Arnold Böcklin in der Berliner Nationalgalerie_
       * _Gemälde von Souchon im Besitz der Tunnelgesellschaft zu Leipzig_
    * Ohne Urheberangabe:
