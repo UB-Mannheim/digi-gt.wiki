@@ -29,7 +29,7 @@ Beispiele für _Meyers Historischer Kalender_:
 
 * 1935:
    * Mit Urheberangabe:
-      * _Phot. F.v.Luschan_ (+ 1924)
+      * _Phot. [F. v. Luschan](https://de.wikipedia.org/wiki/Felix_von_Luschan)_ (+ 1924)
       * _Phot. Rudolf Herold, Magdeburg._ 
       * _Phot. Verkehrsamt der Stadt Magdeburg._
       * _Nach einem Kupferstich von M. Merian, 1645._
