@@ -37,7 +37,8 @@ Beispiele für _Meyers Historischer Kalender_:
 * 1941:
    * Mit Urheberangabe:
       * _Aufnahme Lore Bücking, Leipzig_
-      * _Gemälde von Arnold Böcklin in der Berliner Nationalgalerie_
+      * _Zeichnung von Ed. Martana_ (+1929)
+      * _Gemälde von Arnold Böcklin in der Berliner Nationalgalerie_ (+1902)
       * _Gemälde von Souchon im Besitz der Tunnelgesellschaft zu Leipzig_
    * Ohne Urheberangabe:
       * _Aigues-Mortes im Rhonedelta in Südfrankreich. (gar keine Quellenangabe)_
